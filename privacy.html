@@ -33,13 +33,18 @@ footer{color:var(--dim);font-size:13px;padding:24px 0 48px;border-top:1px solid 
 <div class="meta">最終更新 2026-11-29 · KOTETSU, Corp.</div>
 
 <h2>収集するデータ</h2>
-<p>ペンギンギャラクシーは、利用者の個人情報・利用状況・識別子を<strong>一切収集しません</strong>。開発者のサーバーへ何かを送ることもありません。解析 SDK、広告 SDK、トラッキングは含まれていません。アカウント登録・ログインもありません。</p>
+<p>ペンギンギャラクシーが開発者のサーバーへ送るのは、<strong>ゲームの得点の数字だけ</strong>です。氏名、メールアドレス、端末の識別子、位置情報など、利用者を特定できる情報は<strong>一切収集しません</strong>。解析 SDK、広告 SDK、トラッキングは含まれていません。アカウント登録・ログインもありません。</p>
 
 <h2>端末内に保存するもの</h2>
-<p>最高得点だけを端末内に保存します。アプリを削除するとすべて削除されます。</p>
+<p>自分の最高得点だけを端末内に保存します。アプリを削除すると削除されます。</p>
 
 <h2>通信</h2>
-<p>本アプリはインターネットへの通信を行いません。</p>
+<p>全ユーザーの最高得点を表示するために、次の通信だけを行います。</p>
+<ul>
+<li>起動時とゲームオーバー時に、全ユーザーの最高得点をサーバーから受け取ります。</li>
+<li>ゲームオーバー時に、その回の得点の数字をサーバーへ送ります。サーバーは、全員の中でいちばん高い得点を1つだけ保存します。だれの得点かは記録しません。</li>
+</ul>
+<p>通信の性質上、接続元の IP アドレスがサーバーに届きますが、得点と結びつけて保存・利用することはありません。インターネットにつながっていなくても、ゲームは遊べます。</p>
 
 <h2>お子様のプライバシー</h2>
 <p>本アプリは、年齢にかかわらず、いかなる個人情報も収集しません。</p>
@@ -55,13 +60,18 @@ footer{color:var(--dim);font-size:13px;padding:24px 0 48px;border-top:1px solid 
 <div class="meta">Last updated 2026-11-29 · KOTETSU, Corp.</div>
 
 <h2>Data we collect</h2>
-<p>Penguin Galaxy collects <strong>no</strong> personal information, usage data or identifiers. Nothing is sent to the developer's servers. The app contains no analytics SDK, no advertising SDK and no tracking. There is no account or sign-in.</p>
+<p>The only thing Penguin Galaxy sends to the developer's server is <strong>the score number of a game</strong>. It collects <strong>no</strong> information that can identify you: no name, e-mail address, device identifier or location. The app contains no analytics SDK, no advertising SDK and no tracking. There is no account or sign-in.</p>
 
 <h2>Data stored on your device</h2>
-<p>Only your best score is stored on the device. Deleting the app deletes it.</p>
+<p>Only your own best score is stored on the device. Deleting the app deletes it.</p>
 
 <h2>Network</h2>
-<p>The app does not communicate over the internet.</p>
+<p>To show the best score among all players, the app makes only these requests:</p>
+<ul>
+<li>At launch and at game over, it receives the all-player best score from the server.</li>
+<li>At game over, it sends that game's score number to the server. The server keeps only the single highest score among everyone, and does not record whose score it is.</li>
+</ul>
+<p>As with any connection, your IP address reaches the server, but it is not stored or used together with the score. The game can be played without an internet connection.</p>
 
 <h2>Children's privacy</h2>
 <p>The app collects no personal information from anyone, regardless of age.</p>
